@@ -1,0 +1,6 @@
+print(" I like dogs.")
+print(630)
+print("hi \n")
+print("first line", end="*")
+print("second line")
+print("phone number" , 1234567890)
